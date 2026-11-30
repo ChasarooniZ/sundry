@@ -1,12 +1,16 @@
 ## Unreleased
+
+## 1.13.0
+
 - **New**
   - `Highlight - Voice Activity`
     - Uses the browser voice activity of your mic (doesn't actually record any audio) and creates an indicator on the User's Character's token, or on a controlled token if the user's character has no active tokens
-    - *requires sequencer to work*
+    - _requires sequencer to work_
 - **Updated**
   - Added a new User Message Color option `Top Border`
- 
+
 ## 1.12.3
+
 - Updated French translation (🌐 @rectulo, @RadicalBlue)
 
 ## 1.12.2
