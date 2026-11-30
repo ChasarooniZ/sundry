@@ -1,5 +1,9 @@
 ## Unreleased
 
+## 1.13.1
+
+- Fixed Exploration Activities setting name localization
+
 ## 1.13.0
 
 - **New**

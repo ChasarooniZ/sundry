@@ -159,7 +159,7 @@
             }
           }
         },
-        "exploration-activites": {
+        "exploration-activities": {
           "name": "Show Exploration Activities - GM",
           "hint": "Whenever you highlight tokens (default key is Alt) it will also add an overlay of an icon representing their exploration activity (Note: this requires Sequencer, also you can modify the icon on the activity to modify what is displayed)"
         },
