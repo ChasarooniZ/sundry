@@ -631,10 +631,10 @@ export function registerKeybindings() {
       ui.notifications.info(
         window.sundryMuteVoice
           ? game.i18n.localize(
-              `${MODULE_ID}.controls.mute-voice-activity.notification.unmuted`,
+              `${MODULE_ID}.controls.mute-voice-activity.notification.muted`,
             )
           : game.i18n.localize(
-              `${MODULE_ID}.controls.mute-voice-activity.notification.muted`,
+              `${MODULE_ID}.controls.mute-voice-activity.notification.unmuted`,
             ),
       );
     },
