@@ -38,7 +38,8 @@
           "choices": {
             "off": "Off",
             "20-percent": "20 %",
-            "set-length": "Set Amt"
+            "set-length": "Set Amt",
+            "top-border": "Top Border"
           }
         },
         "pf2e-hud": {

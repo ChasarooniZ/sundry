@@ -84,6 +84,7 @@ export function setupSettings() {
       off: `${MODULE_ID}.module-settings.colorize.message.choices.off`,
       "20-percent": `${MODULE_ID}.module-settings.colorize.message.choices.20-percent`,
       "set-length": `${MODULE_ID}.module-settings.colorize.message.choices.set-length`,
+      "top-border": `${MODULE_ID}.module-settings.colorize.message.choices.top-border`,
     },
   });
 

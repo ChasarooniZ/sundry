@@ -42,6 +42,7 @@ export const DISPOSITION_STATES = [
 export const STYLE_MODES = {
   "20-percent": "sundry-message-user-color-gradient-twenty",
   "set-length": "sundry-message-user-color-header-set-amt",
+  "top-border": "sundry-message-user-color-top-border",
 };
 export const STYLE_LIST = Object.values(STYLE_MODES);
 
@@ -116,4 +117,4 @@ export const RELEVANT_MODES = new Set([
   "relevant-under-1-min",
 ]);
 
-export const EMPTY_SET = new Set([])
+export const EMPTY_SET = new Set([]);

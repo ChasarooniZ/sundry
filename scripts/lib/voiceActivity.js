@@ -77,7 +77,7 @@ export function setupVoiceActivityChecker() {
             if (t) {
               new Sequence()
                 .effect()
-                .file("modules/sundry/assets/border/default.svg")
+                .file("modules/sundry/assets/border/default.png")
                 .name(`voice-activity-${game.user.id}`)
                 .fadeIn(200)
                 .fadeOut(200)
