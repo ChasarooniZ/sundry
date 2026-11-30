@@ -38,7 +38,8 @@
           "choices": {
             "off": "Off",
             "20-percent": "20 %",
-            "set-length": "Set Amt"
+            "set-length": "Set Amt",
+            "top-border": "Top Border"
           }
         },
         "pf2e-hud": {
@@ -77,6 +78,16 @@
           "choices": {
             "xp": "Factor in XP %",
             "no-xp": "Do NOT factor in XP %"
+          }
+        },
+        "voice-activity": {
+          "enabled": {
+            "name": "Voice Activity - Enabled",
+            "hint": "[Restarts] Uses the browser voice activity of your mic (doesn't actually record any audio) and creates an indicator on the User's Character's token, or on a controlled token if the user's character has no active tokens"
+          },
+          "threshold": {
+            "name": "Voice Activity - Threshold",
+            "hint": "The audio threshold in DB to use for the voice activity setting (is per user)"
           }
         }
       },
@@ -270,6 +281,14 @@
       "random-location": {
         "name": "Random Location Picker",
         "hint": "When activated click a number of locations on the map to target, them right click to have it randomly select a point (requires `Sequencer`)"
+      },
+      "mute-voice-activity": {
+        "name": "Mute Voice Activity",
+        "hint": "Mutes Voice Activity for the purposes of the voice activity indicator",
+        "notification": {
+          "muted": "[Sundry] Voice Activity Muted",
+          "unmuted": "[Sundry] Voice Activity Unmuted"
+        }
       }
     },
     "notification": {
@@ -294,6 +313,9 @@
       },
       "controls": {
         "disabled": "[Sundry] The control {name} is currently disabled in the settings, enable it use this hotkey (this message will only show the first time the GM uses this control per session)"
+      },
+      "voice-activity": {
+        "notice": "A GM has added a voice activity module to give you 'discord-like' voice activity highlights on your token. This does NOT record, share, or save any Mic or Cam data outside of using the DB level to determine when to display the indicator. To adjust the threshold go to Module Settings -> Sundry -> Voice Activity - Threshold (you can also set it to 0 or disable cam/mic access to prevent any indicator from showing)"
       }
     },
     "display": {

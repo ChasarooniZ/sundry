@@ -84,6 +84,7 @@ export function setupSettings() {
       off: `${MODULE_ID}.module-settings.colorize.message.choices.off`,
       "20-percent": `${MODULE_ID}.module-settings.colorize.message.choices.20-percent`,
       "set-length": `${MODULE_ID}.module-settings.colorize.message.choices.set-length`,
+      "top-border": `${MODULE_ID}.module-settings.colorize.message.choices.top-border`,
     },
   });
 
@@ -137,6 +138,42 @@ export function setupSettings() {
       off: `${MODULE_ID}.module-settings.colorize.message.choices.off`,
       xp: `${MODULE_ID}.module-settings.display.action-comparison.choices.xp`,
       "no-xp": `${MODULE_ID}.module-settings.display.action-comparison.choices.no-xp`,
+    },
+  });
+
+  game.settings.register(MODULE_ID, "display.voice-activity.enabled", {
+    name: `${MODULE_ID}.module-settings.display.voice-activity.enabled.name`,
+    hint: `${MODULE_ID}.module-settings.display.voice-activity.enabled.hint`,
+    scope: "world",
+    config: true,
+    default: false,
+    type: Boolean,
+    requiresReload: true,
+  });
+
+  game.settings.register(MODULE_ID, "display.voice-activity.notification", {
+    name: "",
+    hint: "",
+    scope: "user",
+    config: false,
+    default: false,
+    type: Boolean,
+  });
+
+  game.settings.register(MODULE_ID, "display.voice-activity.threshold", {
+    name: `${MODULE_ID}.module-settings.display.voice-activity.threshold.name`,
+    hint: `${MODULE_ID}.module-settings.display.voice-activity.threshold.hint`,
+    scope: "user",
+    config: true,
+    default: -50,
+    type: Number,
+    range: {
+      min: -100,
+      step: 5,
+      max: 0,
+    },
+    onChange: (value) => {
+      window.sundryVoiceActivityThreshold = value;
     },
   });
 
@@ -591,6 +628,26 @@ export function registerKeybindings() {
     },
     onUp: () => {},
     restricted: false, // Restrict this Keybinding to gamemaster only?
+    precedence: CONST.KEYBINDING_PRECEDENCE.NORMAL,
+  });
+
+  game.keybindings.register(MODULE_ID, "mute-voice-activity", {
+    name: game.i18n.localize(`${MODULE_ID}.controls.mute-voice-activity.name`),
+    hint: game.i18n.localize(`${MODULE_ID}.controls.mute-voice-activity.hint`),
+    editable: [],
+    onDown: (context) => {
+      window.sundryMuteVoice = !window?.sundryMuteVoice;
+      ui.notifications.info(
+        window.sundryMuteVoice
+          ? game.i18n.localize(
+              `${MODULE_ID}.controls.mute-voice-activity.notification.muted`,
+            )
+          : game.i18n.localize(
+              `${MODULE_ID}.controls.mute-voice-activity.notification.unmuted`,
+            ),
+      );
+    },
+    onUp: () => {},
     precedence: CONST.KEYBINDING_PRECEDENCE.NORMAL,
   });
 
