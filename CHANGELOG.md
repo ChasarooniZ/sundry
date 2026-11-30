@@ -2,7 +2,7 @@
 
 ## 1.13.1
 
-- Fixed Exploration Activities setting name localization
+- Fixed Exploration Activities setting name localization (🐛 @RedB)
 
 ## 1.13.0
 
