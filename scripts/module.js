@@ -37,7 +37,6 @@ import { setupPanToCombatant } from "./lib/panToCurrentCombatant.js";
 import { setupPlayerListToggleButton } from "./lib/hidePlayerList.js";
 import { setupDisplayActionComparison } from "./lib/showPlayerActionEquivalance.js";
 import {
-  setupHideActorEffects,
   setupHideTokenEffects,
 } from "./lib/tokenEffectHider.js";
 import { setupRotateProneTokens } from "./lib/rotateProneTokens.js";

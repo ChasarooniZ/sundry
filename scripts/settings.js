@@ -152,6 +152,8 @@ export function setupSettings() {
   });
 
   game.settings.register(MODULE_ID, "display.voice-activity.notification", {
+    name: "",
+    hint: "",
     scope: "user",
     config: false,
     default: false,

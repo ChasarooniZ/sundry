@@ -315,7 +315,7 @@
         "disabled": "[Sundry] The control {name} is currently disabled in the settings, enable it use this hotkey (this message will only show the first time the GM uses this control per session)"
       },
       "voice-activity": {
-        "notice": "A GM has added a voice activity module to give you 'discord-like' voice activity highlights on your token. This does <b>Not</b> record, share, or save any Mic or Cam data outside of using the DB level to determine when to display the indicator. To adjust the threshold go to Module Settings -> Sundry -> Voice Activity - Threshold (you can also set it to 0 or disable cam/mic access to prevent any indicator from showing)"
+        "notice": "A GM has added a voice activity module to give you 'discord-like' voice activity highlights on your token. This does NOT record, share, or save any Mic or Cam data outside of using the DB level to determine when to display the indicator. To adjust the threshold go to Module Settings -> Sundry -> Voice Activity - Threshold (you can also set it to 0 or disable cam/mic access to prevent any indicator from showing)"
       }
     },
     "display": {
