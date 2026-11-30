@@ -281,6 +281,14 @@
       "random-location": {
         "name": "Random Location Picker",
         "hint": "When activated click a number of locations on the map to target, them right click to have it randomly select a point (requires `Sequencer`)"
+      },
+      "mute-voice-activity": {
+        "name": "Mute Voice Activity",
+        "hint": "Mutes Voice Activity for the purposes of the voice activity indicator",
+        "notification": {
+          "muted": "[Sundry] Voice Activity Muted",
+          "unmuted": "[Sundry] Voice Activity Unmuted"
+        }
       }
     },
     "notification": {

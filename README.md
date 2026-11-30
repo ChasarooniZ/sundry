@@ -87,7 +87,9 @@ https://github.com/user-attachments/assets/5a8ac4dd-861e-4751-93ce-de5ca0cb18ab
     - This new feature adds "Skyrim Esque" loading screens which you can configure by linking a journal UUID of a journal filled with images and captions in the module settings
     - **Notes**
       - The current loading image changes based on the current minute (in a very optimistic attempt to make the players loading similar)
-      - This feature may at some point get transitioned out to a separate more "animation focused" module, but since it just uses CSS i figured it could fit here for now (and it allows it to be system agnostic)
+      - This feature may at some point get transitioned out to a separate more "animation focused" module, but since it just uses CSS i figured it could fit here for now (and it allows it to be system agnostic)\
+  - `Voice Activity`
+    - Uses the browser voice activity of your mic (doesn't actually record any audio) and creates an indicator on the User's Character's token, or on a controlled token if the user's character has no active tokens
 
 - **Hotkey**
   - `Character Campaign Notes` - Adds a new hotkey (Default `N`) to open an editable dialog of their assigned character's `Campaign Notes` field on their character sheet for quick access

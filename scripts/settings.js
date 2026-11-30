@@ -622,6 +622,26 @@ export function registerKeybindings() {
     precedence: CONST.KEYBINDING_PRECEDENCE.NORMAL,
   });
 
+  game.keybindings.register(MODULE_ID, "mute-voice-activity", {
+    name: game.i18n.localize(`${MODULE_ID}.controls.mute-voice-activity.name`),
+    hint: game.i18n.localize(`${MODULE_ID}.controls.mute-voice-activity.hint`),
+    editable: [],
+    onDown: (context) => {
+      window.sundryMuteVoice = !window?.sundryMuteVoice;
+      ui.notifications.info(
+        window.sundryMuteVoice
+          ? game.i18n.localize(
+              `${MODULE_ID}.controls.mute-voice-activity.notification.unmuted`,
+            )
+          : game.i18n.localize(
+              `${MODULE_ID}.controls.mute-voice-activity.notification.muted`,
+            ),
+      );
+    },
+    onUp: () => {},
+    precedence: CONST.KEYBINDING_PRECEDENCE.NORMAL,
+  });
+
   game.keybindings.register(MODULE_ID, "toggle-disposition", {
     name: game.i18n.localize(`${MODULE_ID}.controls.toggle-disposition.name`),
     hint: game.i18n.localize(`${MODULE_ID}.controls.toggle-disposition.hint`),

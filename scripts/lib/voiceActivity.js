@@ -41,7 +41,7 @@ export function setupVoiceActivityChecker() {
         // Retrieved 2026-11-14, License - CC BY-SA 3.0
 
         const rms = calculateRMS(array);
-        const decibel = 20 * Math.log10(rms);
+        const decibel = window.sundryMuteVoice ? 0 : 20 * Math.log10(rms);
 
         if (window.sundryVoiceSettingsOpen && new Date() - lastUpdate > 500) {
           lastUpdate = new Date();
@@ -93,7 +93,7 @@ export function setupVoiceActivityChecker() {
         }
         passed = decibel >= window.sundryVoiceActivityThreshold;
       };
-    })
+    });
 }
 
 // From Geeks for Geeks
