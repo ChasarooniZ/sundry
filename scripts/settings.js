@@ -151,6 +151,13 @@ export function setupSettings() {
     requiresReload: true,
   });
 
+  game.settings.register(MODULE_ID, "display.voice-activity.notification", {
+    scope: "user",
+    config: false,
+    default: false,
+    type: Boolean,
+  });
+
   game.settings.register(MODULE_ID, "display.voice-activity.threshold", {
     name: `${MODULE_ID}.module-settings.display.voice-activity.threshold.name`,
     hint: `${MODULE_ID}.module-settings.display.voice-activity.threshold.hint`,

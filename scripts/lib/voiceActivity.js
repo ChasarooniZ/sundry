@@ -6,6 +6,18 @@ export function setupVoiceActivityChecker() {
   // Retrieved 2026-11-14, License - CC BY-SA 4.0
   const debug = false; //true;
 
+  if (!game.settings.get(MODULE_ID, "display.voice-activity.notification")) {
+    game.settings.set(MODULE_ID, "display.voice-activity.notification", true);
+    foundry.applications.api.DialogV2.confirm({
+      window: {
+        title: `Sundry. ${game.i18n.localize(`${MODULE_ID}.module-settings.display.voice-activity.enabled.name`)}`,
+      },
+      content: game.i18n.localize("sundry.notification.voice-activity.notice"),
+      rejectClose: false,
+      modal: false,
+    });
+  }
+
   Hooks.on("renderSettingsConfig", (_, html) => {
     window.sundryVoiceSettingsOpen = true;
   });
