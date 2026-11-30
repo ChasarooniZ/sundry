@@ -66,8 +66,6 @@ export function setupVoiceActivityChecker() {
           }
         }
 
-        //   console.log(Math.round(decibel));
-
         if (decibel > window.sundryVoiceActivityThreshold) {
           if (!passed) {
             passed = true;
@@ -94,13 +92,8 @@ export function setupVoiceActivityChecker() {
           });
         }
         passed = decibel >= window.sundryVoiceActivityThreshold;
-        // colorPids(average);
       };
     })
-    .catch(function (err) {
-      /* handle the error */
-      console.error(err);
-    });
 }
 
 // From Geeks for Geeks
