@@ -1,5 +1,9 @@
 ## Unreleased
 
+## 1.13.2
+
+- Fixed bad grammar in some settings
+
 ## 1.13.1
 
 - Fixed Exploration Activities setting name localization (🐛 @RedB)
