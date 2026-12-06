@@ -127,7 +127,7 @@
         "header": {
           "button-text": {
             "name": "Header Button Text",
-            "hint": "Hides the header buttons' text, but keeps their icons in tact for this with a lot of modules"
+            "hint": "Hides the header buttons' text, but keeps their icons intact for those with a lot of modules"
           }
         },
         "hud": {
