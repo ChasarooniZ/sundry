@@ -38,7 +38,8 @@
           "choices": {
             "off": "Wyłącz",
             "20-percent": "20 %",
-            "set-length": "Ustaw wartość"
+            "set-length": "Ustaw wartość",
+            "top-border": "Górna krawędź"
           }
         },
         "pf2e-hud": {
@@ -78,6 +79,16 @@
             "xp": "Współczynnik PD (%)",
             "no-xp": "NIE uwzględniaj wartości % PD"
           }
+        },
+        "voice-activity": {
+          "enabled": {
+            "name": "Wskaźnik mówienia – włącz",
+            "hint": "[Wymaga ponownego uruchomienia] Przeglądarka wykrywa mowę przez mikrofon bez nagrywania dźwięku. Gdy mówisz, na żetonie twojej postaci pojawia się wskaźnik. Jeśli postać nie ma aktywnych żetonów, wskaźnik pojawia się na sterowanym przez ciebie żetonie."
+          },
+          "threshold": {
+            "name": "Wskaźnik mówienia – próg",
+            "hint": "Próg głośności w dB, przy którym pojawia się wskaźnik mówienia. Każdy użytkownik ustawia go osobno."
+          }
         }
       },
       "hide": {
@@ -116,7 +127,7 @@
         "header": {
           "button-text": {
             "name": "Tekst przycisków na karcie tytułowej",
-            "hint": "Ukrywa tekst przycisków nagłówka, ale zachowuje ich ikony w nienaruszonym stanie dla wielu modułów"
+            "hint": "Ukrywa podpisy przycisków w nagłówku, pozostawiając same ikony. Przydaje się przy dużej liczbie modułów."
           }
         },
         "hud": {
@@ -129,6 +140,10 @@
               "visible": "Domyślnie widoczne"
             }
           }
+        },
+        "item-mystification-helper": {
+          "name": "Ukrywanie właściwości przedmiotu (błędna identyfikacja)",
+          "hint": "Przeciągnij inny przedmiot na kartę identyfikacji, aby pokazać go jako wynik błędnej identyfikacji. Moduł ukrywa też cechę „przeklęty” do czasu prawidłowej identyfikacji przedmiotu."
         },
         "sell-all-treasure": {
           "name": "Sprzedaj wszystkie skarby",
@@ -143,6 +158,10 @@
               "hint": "Podświetl niezrobione rzuty, sprawiając, że będą świecić w funkcji 'Pomocnik celowania' w 'PF2e Toolbelt', aby było bardziej oczywiste, że należy je wykonać"
             }
           }
+        },
+        "exploration-activities": {
+          "name": "Pokaż czynności eksploracyjne – MG",
+          "hint": "Gdy podświetlasz żetony (domyślnie klawiszem Alt), na każdym z nich pojawia się również ikona czynności eksploracyjnej. Ta funkcja wymaga modułu Sequencer. Aby zmienić wyświetlaną ikonę, zmień ją w ustawieniach czynności."
         },
         "languages-known": {
           "name": "Znajomość języków stworzeń przez drużynę",
@@ -228,6 +247,10 @@
             "all": "Wszystkie funkcje",
             "reaction-only": "Śledź wyłącznie wysłane reakcje",
             "off": "Wyłączone"
+          },
+          "reactive-strike": {
+            "name": "Wykorzystanie reakcji – Reaktywne Uderzenie",
+            "hint": "Ataki wykonywane w walce poza własną turą liczą się jako reakcje. Moduł dodaje na żetonie odpowiedni efekt lub zwiększa jego wartość."
           }
         }
       },
@@ -258,6 +281,14 @@
       "random-location": {
         "name": "Wybór losowej lokalizacji",
         "hint": "Po włączeniu funkcji kliknij kilka miejsc na mapie, które chcesz wybrać jako cele, a następnie kliknij prawym przyciskiem myszy, aby losowo wybrać punkt (wymagany jest moduł `Sequencer`)"
+      },
+      "mute-voice-activity": {
+        "name": "Wyłącz wskaźnik mówienia",
+        "hint": "Wyłącza sygnalizowanie mowy na żetonie.",
+        "notification": {
+          "muted": "[Sundry] Wyłączono wskaźnik mówienia",
+          "unmuted": "[Sundry] Włączono wskaźnik mówienia"
+        }
       }
     },
     "notification": {
@@ -282,6 +313,9 @@
       },
       "controls": {
         "disabled": "[Różne] Element sterujący {name} jest obecnie wyłączony w ustawieniach; aby go włączyć, użyj tego skrótu klawiszowego (ten komunikat pojawi się tylko przy pierwszym użyciu tego elementu sterującego przez MG w danej sesji)"
+      },
+      "voice-activity": {
+        "notice": "MG włączył moduł, który podświetla twój żeton, gdy mówisz, podobnie jak Discord. Moduł NIE nagrywa, nie udostępnia ani nie zapisuje danych z mikrofonu lub kamery. Korzysta wyłącznie z poziomu głośności w dB, aby określić, kiedy pokazać wskaźnik. Próg możesz zmienić w menu Ustawienia modułów → Sundry → Wskaźnik mówienia – próg. Aby ukryć wskaźnik, ustaw próg na 0 lub wyłącz dostęp do kamery i mikrofonu."
       }
     },
     "display": {
@@ -290,10 +324,15 @@
         "title": "Notatki dotyczące kampanii"
       },
       "team-members": "członkowie",
-      "property-runes": "Runy Właściwości\n"
+      "property-runes": "Runy Właściwości\n",
+      "drop-item": "Upuść przedmiot do błędnej identyfikacji"
     },
     "tooltip": {
       "hud": {
+        "actor-effects": {
+          "show": "Pokaż efekty aktora",
+          "hide": "Ukryj efekty aktora"
+        },
         "player-list": {
           "show": "Pokaż listę graczy",
           "hide": "Ukryj listę graczy"
@@ -304,7 +343,8 @@
         "action": "Akcje",
         "free": "Darmowe akcje",
         "reaction": "Reakcje"
-      }
+      },
+      "mystification-drop-zone": "Upuść tutaj inny przedmiot, aby zastąpić ustawienia błędnej identyfikacji bieżącego przedmiotu."
     },
     "items": {
       "effects": {
